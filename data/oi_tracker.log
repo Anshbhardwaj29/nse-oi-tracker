@@ -16858,3 +16858,6 @@
 2026-12-10 17:59:34  INFO     Slot 12.20 nikal gaya — skip
 2026-12-10 17:59:34  WARNING  Koi data collect nahi hua — file nahi bani. (Market band tha, holiday tha, ya saare fetch fail hue)
 2026-12-11 19:22:12  INFO     Aaj market band hai (2026-12-12) — skip
+2026-12-14 18:59:05  INFO     NSE session ready (cookies mil gaye)
+2026-12-14 18:59:05  INFO     Session start — 38 slots, file: /home/runner/work/nse-oi-tracker/nse-oi-tracker/data/NSE_OI_2026-12-15.xlsx
+2026-12-14 18:59:05  INFO     Wait for 09.15 (31554 sec)...
